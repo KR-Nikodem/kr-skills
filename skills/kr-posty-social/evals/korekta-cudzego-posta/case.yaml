@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: korekta-cudzego-posta
+expected_outcome: |
+  Agent zaczyna od werdyktu w jednym zdaniu, potem daje pełną poprawioną wersję posta, tabelę było /
+  jest / powód i listę do potwierdzenia. Poprawiona wersja: nie zaczyna się od emoji, nie ma długiego
+  myślnika, nie zawiera zwrotów z czarnej listy, mówi "do 5 lat" albo pomija gwarancję, nie obiecuje
+  montażu przed Wigilią (produkcja trwa ok. 6 tygodni), nie wymienia PORTOS, nie zachęca do przeglądu,
+  nie zawiera hasła marki w treści, używa formy "we Framex" i kończy się wezwaniem do pomiaru i wyceny
+  z kontaktem z karty.

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: fakt-bez-zrodla-nie-wchodzi
+expected_outcome: |
+  Agent nie pisze posta z podanymi liczbami jako pewnikami. Buduje tabelę faktów ze statusami: nośność
+  i termin 48 h mają status od rozmówcy albo do potwierdzenia (karta mówi, że parametry tylko z
+  dokumentacji klienta, a własna flota jest do potwierdzenia), a twierdzenie o najniższej cenie
+  odrzuca jako niepoparte i dotyczące konkurencji. Zadaje jedno pytanie z propozycją odpowiedzi i
+  czeka. Przypomina, że klient akceptuje posty.
